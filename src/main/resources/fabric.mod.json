@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "fastplace",
+  "version": "${version}",
+  "name": "Fast Block Placement",
+  "description": "Hold right-click to place blocks continuously, with a configurable speed.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.fastplace.FastPlaceClient"],
+    "modmenu": ["com.example.fastplace.config.ModMenuIntegration"]
+  },
+  "mixins": [
+    { "config": "fastplace.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

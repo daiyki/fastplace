@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "mode": "HOLD",
+  "delayTicks": 4,
+  "showMessages": true
+}

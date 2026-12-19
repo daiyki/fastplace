@@ -1,0 +1,26 @@
+{
+  "key.category.fastplace.main": "Fast Block Placement",
+  "key.fastplace.toggle": "Toggle Fast Placement",
+
+  "fastplace.on": "ON",
+  "fastplace.off": "OFF",
+
+  "fastplace.message.hold": "Fast Placement: %s",
+  "fastplace.message.auto": "Fast Placement (auto-place): %s",
+
+  "fastplace.config.title": "Fast Block Placement",
+  "fastplace.config.enabled": "Fast Placement: %s",
+  "fastplace.config.mode": "Mode: %s",
+  "fastplace.config.mode.hold": "Hold right-click",
+  "fastplace.config.mode.toggle": "Toggle (auto-place)",
+  "fastplace.config.preset": "Speed preset: %s",
+  "fastplace.config.preset.vanilla": "Vanilla-like (4 ticks)",
+  "fastplace.config.preset.normal": "Normal (3 ticks)",
+  "fastplace.config.preset.fast": "Fast (2 ticks)",
+  "fastplace.config.preset.turbo": "Turbo (1 tick)",
+  "fastplace.config.preset.custom": "Custom",
+  "fastplace.config.delay": "Placement delay: %s ticks (%s ms, %s/sec)",
+  "fastplace.config.messages": "Status messages: %s",
+  "fastplace.config.reset": "Reset to defaults",
+  "fastplace.config.done": "Done"
+}
