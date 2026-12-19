@@ -1,4 +1,5 @@
 # Fast Block Placement (Fabric, Minecraft 26.4)
+This mod is assisted by Claude.
 
 Hold right-click to place blocks faster. Client-side only.
 
