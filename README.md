@@ -36,7 +36,6 @@ Put `fastplace-1.0.0.jar`, Fabric API and Mod Menu in `.minecraft/mods`, using F
 | Keybind (Controls menu) + on-screen status message | implemented |
 | Mod Menu screen, hold/toggle mode, reset | implemented |
 | Config saved to JSON, validated, applies instantly | implemented |
-| Compiled and tested against 26.4 | NOT YET - first build pending |
 
 ## Known limitations
 - 1 tick (50 ms) is the fastest possible: Minecraft reads the mouse once per tick.
